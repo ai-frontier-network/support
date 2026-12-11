@@ -1008,5 +1008,20 @@
     "url": "https://www.cnbc.com/2026/12/10/assassins-creed-maker-ubisoft.html",
     "processed_at": "2026-12-10T12:09:35.986099",
     "status": "published"
+  },
+  {
+    "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
+    "processed_at": "2026-12-11T12:53:56.073914",
+    "status": "skipped"
+  },
+  {
+    "url": "https://www.cnbc.com/2026/12/11/briefing-room-tech-selloff-stocks.html",
+    "processed_at": "2026-12-11T12:53:56.073922",
+    "status": "skipped"
+  },
+  {
+    "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
+    "processed_at": "2026-12-11T12:54:00.832347",
+    "status": "published"
   }
 ]
