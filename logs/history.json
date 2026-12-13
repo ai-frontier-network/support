@@ -1028,5 +1028,15 @@
     "url": "https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html",
     "processed_at": "2026-12-12T13:01:36.214493",
     "status": "published"
+  },
+  {
+    "url": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
+    "processed_at": "2026-12-13T10:53:59.182319",
+    "status": "skipped"
+  },
+  {
+    "url": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
+    "processed_at": "2026-12-13T10:54:04.139364",
+    "status": "published"
   }
 ]
