@@ -1048,5 +1048,20 @@
     "url": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
     "processed_at": "2026-12-15T17:43:51.371173",
     "status": "published"
+  },
+  {
+    "url": "https://www.cnbc.com/2026/12/15/trade-tensions-and-the-tech-trade-keep-investors-on-the-sidelines.html",
+    "processed_at": "2026-12-16T10:39:27.878003",
+    "status": "skipped"
+  },
+  {
+    "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
+    "processed_at": "2026-12-16T10:39:27.878016",
+    "status": "skipped"
+  },
+  {
+    "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
+    "processed_at": "2026-12-16T10:39:50.058302",
+    "status": "published"
   }
 ]
