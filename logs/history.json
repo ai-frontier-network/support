@@ -1103,5 +1103,15 @@
     "url": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
     "processed_at": "2026-12-23T04:06:16.711561",
     "status": "published"
+  },
+  {
+    "url": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
+    "processed_at": "2026-12-24T04:13:05.238519",
+    "status": "skipped"
+  },
+  {
+    "url": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
+    "processed_at": "2026-12-24T04:13:09.390284",
+    "status": "published"
   }
 ]
